@@ -1,0 +1,11 @@
+{
+  "appId": "com.heneck.fakfak",
+  "appName": "Heneck Fakfak",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
